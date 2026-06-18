@@ -1,4 +1,7 @@
-package test_task.java_collection;
+package test_task.java_collection.main;
+
+import test_task.java_collection.ArrayMapper;
+import test_task.java_collection.Function;
 
 public class Main {
 
