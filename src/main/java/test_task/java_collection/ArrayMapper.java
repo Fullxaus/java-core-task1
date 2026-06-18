@@ -4,6 +4,7 @@ import java.lang.reflect.Array;
 
 public class ArrayMapper {
 
+
     public static <T> T[] arrayMapping(T[] array, Function<T> function) {
         @SuppressWarnings("unchecked")
         T[] result = (T[]) Array.newInstance(array.getClass().getComponentType(), array.length);
