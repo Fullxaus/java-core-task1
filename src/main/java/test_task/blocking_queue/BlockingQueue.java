@@ -1,6 +1,5 @@
 package test_task.blocking_queue;
 
-
 public class BlockingQueue<T> {
 
     private final Object[] items;
