@@ -3,7 +3,6 @@ package test_task.java_collection.main;
 import test_task.java_collection.ArrayMapper;
 import test_task.java_collection.Function;
 
-
 public class Main {
 
     public static void main(String[] args) {
